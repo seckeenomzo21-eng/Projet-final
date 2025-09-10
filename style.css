@@ -1,0 +1,153 @@
+/* Rese */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    line-height: 1,6;
+}
+/* Navigation */
+header {
+    position: sticky;
+    top: 0;
+    background: #333;
+    padding: 10px 20px;
+    display: flex;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav ul {
+list-style: none;
+display: flex;
+gap: 20px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: color 0,3s;
+}
+nav a:hover {
+    color: #f39c12;
+}
+/*hero*/
+.hero {
+    padding: 50px 20px;
+    background: #f4f4f4;
+    text-align: center;
+}
+.photo-pro{
+width: 200px;
+border-radius: 50px;
+margin-bottom: 20px;
+}
+.btn {
+    display: inline-block;
+    padding: 0,5rem 1rem;
+    background: #0077cc;
+    color: white;
+    border-radius: 50%;
+    text-decoration: none;
+}
+.btn:hover {
+    background: #005fa3;
+}
+/* sections */
+section {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+.skills {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+}
+.skills li {
+    background: #eee;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+/* Projets */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+.img-projet {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0;0;0;0,2);
+}
+article {
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0,3s;
+}
+article:hover {
+    transform: scale(1,05);
+}
+/* Formulaire */
+form {
+    display: flex;
+    flex-direction: column ;
+    gap: 10px;    
+}
+input, textarea;button {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+button {
+    background: #333;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background: #f39c12;
+}
+.socials {
+    text-align: center;
+    margin-top: 1rem;
+}
+.socials a {
+    margin: 0 0,5rem;
+    color: #333;
+    transition: color 0,3s;
+}
+.socials a:hover {
+    color: #0077cc;
+}
+img {
+    width: 300px; /* largeur fixé */
+    height: auto; /* conserve les proportions */
+}
+/* footer */
+footer {
+    text-align: center;
+    padding: 1rem;
+    background: #eee;
+    font-size: 0,9rem;
+}
+/* Responsive */
+@media (min-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .skills {
+        flex-direction: column;
+    }
+}
